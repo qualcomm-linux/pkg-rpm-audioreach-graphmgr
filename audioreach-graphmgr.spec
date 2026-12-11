@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           audioreach-graphmgr
-Version:        1.1.1
+Version:        1.1.3
 Release:        1%{?dist}
 Summary:        AudioReach Audio Graph Manager libraries
 License:        BSD-3-Clause
@@ -77,6 +77,12 @@ find %{buildroot} -name '*.la' -delete
 %{_libdir}/pkgconfig/agmalsaplugin.pc
 
 %changelog
+* Fri Dec 11 2026 Febin Francis <ffrancis@qti.qualcomm.com> - 1.1.3-1
+- Update to 1.1.3
+- Add support to configure the ACDB delta file path
+- Add a tinyalsa control to wake the mixer event thread
+- Restore the device metadata during AIF disconnect
+
 * Tue Oct 27 2026 Febin Francis <ffrancis@qti.qualcomm.com> - 1.1.1-1
 - Update to 1.1.1
 - Link against gsl, ar_osal and ats via pkg-config
